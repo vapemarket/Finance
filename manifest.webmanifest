@@ -1,0 +1,10 @@
+{
+  "name": "Finance Panel",
+  "short_name": "Finance",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#100d19",
+  "theme_color": "#100d19",
+  "description": "Личный учёт доходов, расходов, целей и инвестиций",
+  "icons": []
+}
